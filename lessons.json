@@ -1,5 +1,136 @@
 [
   {
+    "id": "week-5-2026-12-07",
+    "weekLabel": "Week 5 • 現在進行式與校園運動會",
+    "date": "2026-12-07",
+    "title": "A Busy Morning at the School Sports Day",
+    "articleZh": "今天是校園運動會，操場上非常熱鬧。看！湯姆正在跑兩百公尺賽跑，他的同學們正大聲為他加油。在草地上，艾瑪和她的朋友正在吃冰淇淋並喝果汁。同時，老師們正忙著拍照和紀錄成績。大家都在享受這場精采的運動會，每個人臉上都帶著燦爛的笑容。",
+    "grammarFocus": "現在進行式：用來表達「現在正在進行的動作」，句型結構為「主詞 + be動詞 (am/is/are) + 動詞-ing」。",
+    "article": "Today is the school sports day, and the playground is very busy. Look! Tom is running in the two-hundred-meter race, and his classmates are cheering loudly for him. On the grass, Emma and her friends are eating ice cream and drinking juice. At the same time, the teachers are taking pictures and checking the scores. Everyone is enjoying this wonderful sports game, and big smiles are on everyone's face.",
+    "vocabulary": [
+      {
+        "word": "sports day",
+        "kk": "[spɔrts de]",
+        "pos": "n.片",
+        "zh": "運動會",
+        "sentence": "Our school sports day is on Friday."
+      },
+      {
+        "word": "playground",
+        "kk": "[ˈpleɡraʊnd]",
+        "pos": "n.",
+        "zh": "操場、遊樂場",
+        "sentence": "The students are playing basketball on the playground."
+      },
+      {
+        "word": "race",
+        "kk": "[res]",
+        "pos": "n.",
+        "zh": "競賽、賽跑",
+        "sentence": "Judy is fast, and she wins the race."
+      },
+      {
+        "word": "cheer",
+        "kk": "[tʃɪr]",
+        "pos": "v.",
+        "zh": "歡呼、加油",
+        "sentence": "We cheer for our team."
+      },
+      {
+        "word": "score",
+        "kk": "[skɔr]",
+        "pos": "n.",
+        "zh": "分數、成績",
+        "sentence": "What is the score of the game?"
+      },
+      {
+        "word": "smile",
+        "kk": "[smaɪl]",
+        "pos": "n.",
+        "zh": "微笑",
+        "sentence": "A sweet smile is on her face."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "w5-d1",
+        "day": 1,
+        "type": "Day 1｜聽力與大意理解",
+        "isListening": true,
+        "audioPrompt": "Look! Tom is running in the two-hundred-meter race, and his classmates are cheering loudly for him.",
+        "q": "What is Tom doing in the race?",
+        "options": [
+          "He is running.",
+          "He is eating ice cream.",
+          "He is taking pictures."
+        ],
+        "answer": 0,
+        "explanation": "根據文章中的句子「Tom is running in the two-hundred-meter race」，可知湯姆正在跑步。"
+      },
+      {
+        "id": "w5-d2",
+        "day": 2,
+        "type": "Day 2｜單字聽辨與填空",
+        "isListening": true,
+        "audio_prompt": "We are happy on sports day.",
+        "audioPrompt": "The students are playing basketball on the playground.",
+        "q": "The students are playing basketball on the ______.",
+        "options": [
+          "race",
+          "playground",
+          "score"
+        ],
+        "answer": 1,
+        "explanation": "學生打籃球的地點應該是在「操場 (playground)」，故選選項B。"
+      },
+      {
+        "id": "w5-d3",
+        "day": 3,
+        "type": "Day 3｜核心文法檢測",
+        "isListening": false,
+        "audioPrompt": "",
+        "q": "Look! Emma and her friends ______ ice cream on the grass.",
+        "options": [
+          "eat",
+          "ate",
+          "are eating"
+        ],
+        "answer": 2,
+        "explanation": "句首有提示詞「Look! (看!)」，代表動作正在發生，應用現在進行式（be動詞 + 動詞-ing）。主詞 Emma and her friends 是複數，be動詞用 are，故選 are eating。"
+      },
+      {
+        "id": "w5-d4",
+        "day": 4,
+        "type": "Day 4｜細節聽力問答",
+        "isListening": true,
+        "audioPrompt": "On the grass, Emma and her friends are eating ice cream and drinking juice.",
+        "q": "What are Emma and her friends drinking?",
+        "options": [
+          "Juice",
+          "Water",
+          "Milk"
+        ],
+        "answer": 0,
+        "explanation": "根據文章「drinking juice」，可知他們正在喝果汁。"
+      },
+      {
+        "id": "w5-d5",
+        "day": 5,
+        "type": "Day 5｜全週綜合挑戰",
+        "isListening": false,
+        "audioPrompt": "",
+        "q": "Which of the following is TRUE about the story?",
+        "options": [
+          "Teachers are running in the race.",
+          "Students are enjoying the sports day.",
+          "It is a rainy day."
+        ],
+        "answer": 1,
+        "explanation": "文章最後提到「Everyone is enjoying this wonderful sports game」，顯示大家都正享受這場運動會，故選項B正確。"
+      }
+    ]
+  },
+  {
     "id": "week-4-2026-11-18",
     "weekLabel": "Week 4 • 頻率副詞與週末河濱騎單車",
     "date": "2026-11-18",
